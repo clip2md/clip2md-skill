@@ -1,10 +1,23 @@
 {
   "name": "clip2md",
-  "version": "1.0.0",
-  "description": "Clip2MD user Skill for AI assistant web clipping",
+  "version": "1.1.0",
+  "description": "Clip2MD official AI assistant CLI Skill: clip WeChat articles, Xiaohongshu, Douyin, Bilibili, YouTube & Xiaoyuzhou/Apple podcasts into Markdown & transcripts with Obsidian/IMA/Feishu/Notion sync (free tier included)",
+  "homepage": "https://clip2.md/guides/ai-assistant-mcp-skill",
   "main": "scripts/clip2md.js",
   "bin": { "clip2md": "scripts/clip2md.js" },
   "scripts": { "test": "node --test" },
-  "keywords": ["clip2md", "clip", "markdown", "openclaw", "skill"],
+  "keywords": [
+    "clip2md",
+    "clip",
+    "markdown",
+    "openclaw",
+    "clawhub",
+    "skill",
+    "wechat-article",
+    "video-transcript",
+    "podcast-transcript",
+    "obsidian",
+    "tencent-ima"
+  ],
   "license": "MIT-0"
 }
