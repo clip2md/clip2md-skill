@@ -98,7 +98,7 @@ When `result` is called without `--kind`, the CLI reads `preferences.markdown_co
     - **Lite**: `10/day`, `200/month` (plus permanent quota headroom)
     - **Plus**: `30/day`, `300/month` (aligned with daily plan quota, plus permanent quota headroom)
     - **Unpaid Trial Pro**: `5/day`, `20/month` (plus permanent quota headroom; manual web/mini-program clipping retains 60/day)
-    - **Paid Pro (Monthly / Yearly)**: `50/day`, `5000/month`
+    - **Paid Pro (Monthly / Yearly)**: `50/day`, `1500/month`
   - **Active Skill device slots**: `1` for ordinary accounts (Free / Lite / Plus / Trial), `5` for Paid Pro accounts. Subaccounts, disabled accounts, refund-pending accounts, and emergency maintenance pauses are blocked with structured `403`/`503` errors.
 - **`0600` Credential & Prompt-Injection Security Redlines**:
   - The device credential is stored atomically in `~/.clip2md/credentials.json` with `0700` directory and `0600` owner-only file permissions. Legacy `~/.clip2md/config.json` tokens remain only until a Skill connection completes (retained for at most 90 days or the next minor release, never falling back after migration).
