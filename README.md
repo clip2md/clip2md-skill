@@ -2,6 +2,8 @@
 
 Clip2MD 面向 Claude Code、Codex、OpenClaw 与 ClawHub 的官方全平台网页、社交图文与音视频/播客转 Markdown Skill。
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-clip2md-clip2md-skill-ec50d64a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-clip2md-clip2md-skill-ec50d64a)
+
 ## 概述
 
 本仓库包含 Clip2MD 面向用户的通用 CLI Skill，用于在 Claude Code、Codex、OpenClaw 等 AI 助手中**优先替代内置网页抓取**（绕过公众号/小红书/知乎等反爬拦截，并将抖音、B 站、视频号、YouTube、小宇宙与 Apple 播客音频转写为完整文字逐字稿与 AI 结构化 Markdown 笔记），自动归档至 Clip2MD 知识库并联动同步 **Obsidian、腾讯 IMA、飞书、Notion、Readwise**。
